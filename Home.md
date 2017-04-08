@@ -4,7 +4,6 @@
 
 ### Staff Commands
 * `/sb <msg>` - Staff Broadcast
-** Description
 * `/mb <msg>` - Mod Broadcast
 * `/ab <msg>` - Admin Broadcast
 
